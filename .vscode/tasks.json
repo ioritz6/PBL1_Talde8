@@ -8,7 +8,7 @@
               "-Wall",
                 "-g",
                 "simpleSdlWrapper/*.c",
-                //"${relativeFileDirname}/lib/*.c",
+                "${relativeFileDirname}/lib/*.c",
                 "${relativeFileDirname}/*.c",
                 "-IsimpleSdlWrapper",
                 "-I${relativeFileDirname}/",
