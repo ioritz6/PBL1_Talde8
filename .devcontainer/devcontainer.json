@@ -1,0 +1,15 @@
+{
+    "name": "C GUI Windows",
+    "image": "registry.gitlab.com/mu-bd-ce/devcontainers/c:latest",
+    "mounts": [
+        // Mount X11 and pulseaudio sockets
+        "source=/mnt/host/wslg/.X11-unix,target=/tmp/.X11-unix,type=bind",
+        "source=/mnt/host/wslg/PulseServer,target=/tmp/pulseaudio.sock,type=bind"
+    ],
+    "containerEnv": {
+        // Environment variables for X11 and pulseaudio
+        "DISPLAY": ":0",
+        "PULSE_SERVER": "/tmp/pulseaudio.sock"
+    }
+}
+
